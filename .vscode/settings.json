@@ -1,0 +1,4 @@
+{
+    "chat.useNestedAgentsMdFiles": true,
+    "liveServer.settings.CustomBrowser": "chrome"
+}

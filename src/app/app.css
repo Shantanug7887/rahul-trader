@@ -1,0 +1,35 @@
+/* Fade-in and slide-up animation for scroll */
+.animate-on-scroll {
+	opacity: 0;
+	transform: translateY(40px);
+	transition: opacity 0.7s cubic-bezier(.4,0,.2,1), transform 0.7s cubic-bezier(.4,0,.2,1);
+}
+.animate-on-scroll.visible {
+	opacity: 1;
+	transform: none;
+}
+
+body, html {
+	background: #f5f7fa;
+	color: #222f3e;
+	font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+}
+
+/* src/app/app.css */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #020617; /* Dark modern background */
+  color: #e5e7eb; /* Light text color */
+  font-family: 'Inter', sans-serif;
+}
+
+.app-content {
+  flex: 1;
+  padding: 20px;
+}
+

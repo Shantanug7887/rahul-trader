@@ -1,0 +1,54 @@
+<header class="main-header" [class.sticky]="isSticky">
+  <div class="container">
+    <!-- LOGO -->
+    <div class="logo" [routerLink]="['/']">
+      <img src="/images/logo.png" alt="Uttam Traders" style="width: 100px" />
+      <!-- <span class="brand">Uttam Traders</span> -->
+      <small>SEBI Registered MFD</small>
+    </div>
+
+    <!-- MOBILE MENU TOGGLE -->
+    <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle navigation">
+      <span [class.open]="menuOpen"></span>
+      <span [class.open]="menuOpen"></span>
+      <span [class.open]="menuOpen"></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" [class.open]="menuOpen">
+      <a [routerLink]="['/home']" routerLinkActive="active" (click)="closeMenu()">Home</a>
+      <a [routerLink]="['/about']" routerLinkActive="active" (click)="closeMenu()">About</a>
+      <a [routerLink]="['/services']" routerLinkActive="active" (click)="closeMenu()">Services</a>
+
+      <a [routerLink]="['/contact']" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+    </nav>
+
+    <!-- CTA BUTTON -->
+    <div class="cta">
+      <a href="tel:+918600000000" class="btn-call">Call Now</a>
+    </div>
+    <!-- STOCK MARKET LINE ANIMATION -->
+    <div class="stock-line-bg">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path
+          d="M0,120 
+         L80,100 
+         L160,130 
+         L240,90 
+         L320,110 
+         L400,70 
+         L480,95 
+         L560,60 
+         L640,85 
+         L720,55 
+         L800,75 
+         L880,45 
+         L960,65 
+         L1040,40 
+         L1120,60 
+         L1200,50"
+        />
+      </svg>
+    </div>
+  </div>
+</header>

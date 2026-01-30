@@ -1,0 +1,52 @@
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Reach Your <span>Financial Goals</span></h1>
+    <p class="market-text">With Smart Mutual Fund Investments <span>📈</span></p>
+
+    <div class="badge">SEBI Registered Mutual Fund Distributor</div>
+
+    <button routerLink="/contact" class="btn-primary">Get Started</button>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services">
+  <h2>Our Services</h2>
+
+  <p class="section-subtitle">Smart solutions for your financial future</p>
+
+  <div class="service-list">
+    <div
+      class="service-card"
+      *ngFor="let s of services; let i = index"
+      data-aos="zoom-in"
+      [attr.data-aos-delay]="i * 150"
+    >
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.desc }}</p>
+    </div>
+  </div>
+
+  <hr class="content-divider" />
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-us">
+    <h2>Why Choose Us</h2>
+
+    <ul class="why-grid">
+      <li>✔ SEBI Registered Advisor</li>
+      <li>✔ Goal-Based Investment Planning</li>
+      <li>✔ Transparent & Long-Term Approach</li>
+      <li>✔ Personalized Financial Solutions</li>
+    </ul>
+  </section>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+  <h2>Start Your Investment Journey Today</h2>
+  <button [routerLink]="['/contact']" class="btn-secondary">Contact Us</button>
+</section>

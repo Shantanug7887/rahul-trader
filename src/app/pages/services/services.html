@@ -1,0 +1,44 @@
+<section class="services-page animate-on-scroll fade-in-up">
+
+  <!-- INTRO -->
+  <div class="services-intro animate-on-scroll fade-in-up">
+    <h1>Our Services</h1>
+    <p>
+      We offer comprehensive, goal-based financial solutions to help
+      you achieve long-term financial security.
+    </p>
+  </div>
+
+  <!-- SERVICE CARDS -->
+  <div class="services-grid ">
+    <div class="service-card " *ngFor="let s of services">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.desc }}</p>
+
+      <ul>
+        <li *ngFor="let p of s.points">✔ {{ p }}</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="process ">
+    <h2>Our Investment Process</h2>
+
+    <div class="process-steps ">
+      <div class="step "> Understand Your Goals</div>
+      <div class="step "> Create Investment Plan</div>
+      <div class="step "> Invest in Right Funds</div>
+      <div class="step "> Regular Review & Support</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="services-cta">
+    <h2>Need Expert Financial Guidance?</h2>
+    <button routerLink="/contact" class="btn-primary">
+     ➜ Book a Free Consultation
+    </button>
+  </div>
+
+</section>

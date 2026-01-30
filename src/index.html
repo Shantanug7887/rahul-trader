@@ -1,7 +1,16 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+content="
+  default-src 'self';
+  connect-src 'self' http://localhost:4200 http://localhost:7252;
+  script-src 'self' 'unsafe-inline';
+  style-src 'self' 'unsafe-inline';
+  img-src 'self' data:;
+">
+
+
   <title>RahulTader</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">

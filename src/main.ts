@@ -1,6 +1,24 @@
+import 'zone.js';
 import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { App } from './app/app';
+// import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { provideRouter } from '@angular/router';
+import { provideBrowserGlobalErrorListeners } from '@angular/core';
 
-bootstrapApplication(App, appConfig)
-  .catch((err) => console.error(err));
+import { App } from './app/app';
+import { routes } from './app/app.routes';
+
+bootstrapApplication(App, {
+  providers: [
+    // Global error handling
+    provideBrowserGlobalErrorListeners(),
+
+    // HttpClient with support for DI interceptors
+    // provideHttpClient(withInterceptorsFromDi()),
+
+    // Router
+    provideRouter(routes)
+  ],
+})
+.catch(err => console.error(err));
+
+
